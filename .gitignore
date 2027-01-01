@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build output
+dist/
+release/
+coverage/
+
+# local environment & secrets
+.env
+.env.*
+*.local
+
+# test / visual artifacts
+test-output.txt
+artifacts/
+.browser-profile*/
+
+# local helper tooling
+.tools/
+
+# editors & OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
